@@ -1,0 +1,227 @@
+{
+  "fever": {
+    "symptom": "fever",
+    "possible_condition": "Viral Fever",
+    "medicine": "Paracetamol 500mg",
+    "advice": "Take plenty of fluids and rest.",
+    "precautions": "Monitor temperature regularly, avoid cold drinks.",
+    "needs_followup": true,
+    "options": ["1-2 days", "3-5 days", "More than 5 days"]
+  },
+  "headache": {
+    "symptom": "headache",
+    "possible_condition": "Migraine",
+    "medicine": "Ibuprofen 400mg",
+    "advice": "Rest in a dark room, avoid stress.",
+    "precautions": "Stay hydrated, avoid loud noises.",
+    "needs_followup": true,
+    "options": ["Mild", "Moderate", "Severe"]
+  },
+  "cold": {
+    "symptom": "cold",
+    "possible_condition": "Common Cold",
+    "medicine": "Antihistamines",
+    "advice": "Stay warm, use saline nasal spray.",
+    "precautions": "Avoid close contact with others.",
+    "needs_followup": true,
+    "options": ["Runny nose", "Blocked nose", "Both"]
+  },
+  "cough": {
+    "symptom": "cough",
+    "possible_condition": "Dry Cough",
+    "medicine": "Cough suppressant",
+    "advice": "Stay hydrated, avoid irritants.",
+    "precautions": "Avoid smoking and dusty environments.",
+    "needs_followup": true,
+    "options": ["Daytime", "Nighttime", "Persistent"]
+  },
+  "sore_throat": {
+    "symptom": "sore throat",
+    "possible_condition": "Tonsillitis",
+    "medicine": "Antibiotics (if bacterial)",
+    "advice": "Gargle warm salt water, rest.",
+    "precautions": "Avoid acidic and spicy foods.",
+    "needs_followup": true,
+    "options": ["Mild", "Moderate", "Severe"]
+  },
+  "fatigue": {
+    "symptom": "fatigue",
+    "possible_condition": "Chronic Fatigue Syndrome",
+    "medicine": "Antidepressants (if prescribed)",
+    "advice": "Establish a regular sleep schedule.",
+    "precautions": "Avoid overexertion, manage stress.",
+    "needs_followup": true,
+    "options": ["Occasional", "Frequent", "Constant"]
+  },
+  "muscle_pain": {
+    "symptom": "muscle pain",
+    "possible_condition": "Fibromyalgia",
+    "medicine": "Muscle relaxants",
+    "advice": "Gentle stretching exercises.",
+    "precautions": "Avoid sudden movements, manage stress.",
+    "needs_followup": true,
+    "options": ["Localized", "Generalized", "Severe"]
+  },
+  "joint_pain": {
+    "symptom": "joint pain",
+    "possible_condition": "Arthritis",
+    "medicine": "NSAIDs",
+    "advice": "Apply heat or cold packs.",
+    "precautions": "Avoid high-impact activities.",
+    "needs_followup": true,
+    "options": ["Morning stiffness", "Evening pain", "Constant pain"]
+  },
+  "back_pain": {
+    "symptom": "back pain",
+    "possible_condition": "Sciatica",
+    "medicine": "Pain relievers",
+    "advice": "Maintain proper posture, avoid heavy lifting.",
+    "precautions": "Use ergonomic furniture, avoid prolonged sitting.",
+    "needs_followup": true,
+    "options": ["Lower back", "Upper back", "Radiating pain"]
+  },
+  "stomach_pain": {
+    "symptom": "stomach pain",
+    "possible_condition": "Gastritis",
+    "medicine": "Antacids",
+    "advice": "Avoid spicy and acidic foods.",
+    "precautions": "Eat smaller, frequent meals.",
+    "needs_followup": true,
+    "options": ["Upper abdomen", "Lower abdomen", "Cramping"]
+  },
+  "nausea": {
+    "symptom": "nausea",
+    "possible_condition": "Food Poisoning",
+    "medicine": "Anti-nausea medication",
+    "advice": "Stay hydrated, rest.",
+    "precautions": "Avoid solid foods until symptoms subside.",
+    "needs_followup": true,
+    "options": ["After eating", "Morning", "Persistent"]
+  },
+  "diarrhea": {
+    "symptom": "diarrhea",
+    "possible_condition": "Gastroenteritis",
+    "medicine": "Oral rehydration salts",
+    "advice": "Increase fluid intake, avoid dairy.",
+    "precautions": "Wash hands frequently, avoid contaminated food.",
+    "needs_followup": true,
+    "options": ["Watery", "Bloody", "Frequent"]
+  },
+  "constipation": {
+    "symptom": "constipation",
+    "possible_condition": "Irritable Bowel Syndrome",
+    "medicine": "Laxatives (short-term)",
+    "advice": "Increase fiber intake, exercise regularly.",
+    "precautions": "Avoid overuse of laxatives.",
+    "needs_followup": true,
+    "options": ["Occasional", "Chronic", "Painful"]
+  },
+  "skin_rash": {
+    "symptom": "skin rash",
+    "possible_condition": "Eczema",
+    "medicine": "Topical corticosteroids",
+    "advice": "Moisturize skin regularly.",
+    "precautions": "Avoid known irritants.",
+    "needs_followup": true,
+    "options": ["Itchy", "Dry", "Red"]
+  },
+  "itchy_skin": {
+    "symptom": "itchy skin",
+    "possible_condition": "Psoriasis",
+    "medicine": "Topical treatments",
+    "advice": "Apply moisturizers, avoid triggers.",
+    "precautions": "Avoid scratching to prevent infection.",
+    "needs_followup": true,
+    "options": ["Localized", "Generalized", "Severe"]
+  },
+  "swollen_lymph_nodes": {
+    "symptom": "swollen lymph nodes",
+    "possible_condition": "Lymphadenopathy",
+    "medicine": "Antibiotics (if bacterial)",
+    "advice": "Rest, apply warm compresses.",
+    "precautions": "Avoid touching the affected area.",
+    "needs_followup": true,
+    "options": ["Neck", "Armpit", "Groin"]
+  },
+  "shortness_of_breath": {
+    "symptom": "shortness of breath",
+    "possible_condition": "Asthma",
+    "medicine": "Inhalers",
+    "advice": "Avoid known triggers, use inhaler as prescribed.",
+    "precautions": "Monitor breathing regularly.",
+    "needs_followup": true,
+    "options": ["Exercise-induced", "Nighttime", "Constant"]
+  },
+  "chest_pain": {
+    "symptom": "chest pain",
+    "possible_condition": "Angina",
+    "medicine": "Nitroglycerin",
+    "advice": "Rest, avoid stress.",
+    "precautions": "Seek immediate medical attention if pain persists.",
+    "needs_followup": true,
+    "options": ["Sharp", "Dull", "Radiating"]
+  },
+  "leg_swelling": {
+    "symptom": "leg swelling",
+    "possible_condition": "Deep Vein Thrombosis",
+    "medicine": "Anticoagulants",
+    "advice": "Elevate legs, avoid prolonged sitting.",
+    "precautions": "Wear compression stockings.",
+    "needs_followup": true,
+    "options": ["One leg", "Both legs", "Painful"]
+  },
+  "dizziness": {
+    "symptom": "dizziness",
+    "possible_condition": "Vertigo",
+    "medicine": "Vestibular suppressants",
+    "advice": "Avoid sudden head movements.",
+    "precautions": "Sit or lie down when feeling dizzy.",
+    "needs_followup": true,
+    "options": ["Spinning sensation", "Lightheadedness", "Balance issues"]
+  },
+  "memory_loss": {
+    "symptom": "memory loss",
+    "possible_condition": "Alzheimer's Disease",
+    "medicine": "Cholinesterase inhibitors",
+    "advice": "Engage in cognitive exercises.",
+    "precautions": "Maintain a structured routine.",
+    "needs_followup": true,
+    "options": ["Occasional forgetfulness", "Frequent", "Severe"]
+  },
+  "mood_swings": {
+    "symptom": "mood swings",
+    "possible_condition": "Bipolar Disorder",
+    "medicine": "Mood stabilizers",
+    "advice": "Maintain a regular sleep schedule.",
+    "precautions": "Avoid alcohol and drugs.",
+    "needs_followup": true,
+    "options": ["Irritability", "Depression", "Euphoria"]
+  },
+  "anxiety": {
+    "symptom": "anxiety",
+    "possible_condition": "Generalized Anxiety Disorder",
+    "medicine": "Antidepressants",
+    "advice": "Practice relaxation techniques.",
+    "precautions": "Avoid caffeine and stressors.",
+    "needs_followup": true,
+    "options": ["Occasional", "Frequent", "Constant"]
+  },
+  "depression": {
+    "symptom": "depression",
+    "possible_condition": "Major Depressive Disorder",
+    "medicine": "Antidepressants",
+    "advice": "Seek support from loved ones.",
+    "precautions": "Avoid alcohol and drugs.",
+    "needs_followup": true,
+    "options": ["Sadness", "Loss of interest", "Fatigue"]
+  },
+  "sleep_disturbance": {
+    "symptom": "sleep disturbance",
+    "possible_condition": "Insomnia",
+    "medicine": "Sleep aids",
+    "advice": "Establish a bedtime routine.",
+    "precautions": "Limit screen time before bed.",
+    "needs_followup": true,
+    "options": ["Difficulty falling asleep", "Waking up frequently", "Early morning awakening"]
+  }
+}
